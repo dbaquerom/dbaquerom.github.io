@@ -13,7 +13,7 @@ title                    : "Daniel Baquero-Mendez"
 title_separator          : "-"
 name                     : &name "Daniel Baquero-Mendez"
 description              : &description "Daniel Baquero-Mendez, Ph.D. candidate in Politics at New York University. Historical political economy, elites, and state development in Latin America."
-url                      : https://dbaquerom.github.io # CHANGE to https://www.danielbaquero-mendez.com when the domain is switched
+url                      : https://www.danielbaquero-mendez.com
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "dbaquerom/dbaquerom.github.io"
