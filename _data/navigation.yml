@@ -13,5 +13,8 @@ main:
   - title: "Music"
     url: /music/
 
+  - title: "Contact"
+    url: /contact/
+
   - title: "CV"
     url: /files/Daniel-Baquero-Mendez-CV.pdf
