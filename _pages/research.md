@@ -20,7 +20,7 @@ author_profile: true
 <div class="paper">
   <div class="paper-title">Protected Incorporation: Elite Marriage Networks and Political Hierarchy in Peru</div>
   <div class="paper-links">
-    <a href="https://www.dropbox.com/scl/fi/v0pj0h9hfv1ijxb49upm8/JMP_baquero_sept2026.pdf?rlkey=d33fztzbk3qwiqe51ou3zh4xp&st=d7j6k8ff&dl=0">Working Paper</a>
+    <a target="_blank" rel="noopener" href="https://www.dropbox.com/scl/fi/v0pj0h9hfv1ijxb49upm8/JMP_baquero_sept2026.pdf?rlkey=d33fztzbk3qwiqe51ou3zh4xp&st=d7j6k8ff&dl=0">Working Paper</a>
   </div>
   <details class="abstract">
     <summary>Abstract</summary>
@@ -34,10 +34,10 @@ author_profile: true
   <div class="paper-title">Diverse but United: Elites and Public Goods in Early 20th Century Ecuador</div>
   <em>Journal of Historical Political Economy</em> (2026)
   <div class="paper-links">
-    <a href="https://www.emerald.com/jhpe/article/doi/10.1108/JHPE-12-2025-0028/1391987/Diverse-but-united-elites-and-public-goods-in">Article</a>
-    <a href="https://www.dropbox.com/scl/fi/7v8hs0vrpbk16r9czeawn/elite_heterogeneity_may2026.pdf?rlkey=mhmn4zdagak90vj1jx9l15jxf&st=6yph6bhw&dl=0">Working Paper</a>
-    <a href="https://www.dropbox.com/scl/fi/979hvoa4gpic03w8d9cha/diverse_but_united_online_appendix.pdf?rlkey=qdqro6qrgq9x2zxrypm439cc0&st=xblpwe3s&dl=0">Online Appendix</a>
-    <a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/UTGORW">Replication Files</a>
+    <a target="_blank" rel="noopener" href="https://www.emerald.com/jhpe/article/doi/10.1108/JHPE-12-2025-0028/1391987/Diverse-but-united-elites-and-public-goods-in">Article</a>
+    <a target="_blank" rel="noopener" href="https://www.dropbox.com/scl/fi/7v8hs0vrpbk16r9czeawn/elite_heterogeneity_may2026.pdf?rlkey=mhmn4zdagak90vj1jx9l15jxf&st=6yph6bhw&dl=0">Working Paper</a>
+    <a target="_blank" rel="noopener" href="https://www.dropbox.com/scl/fi/979hvoa4gpic03w8d9cha/diverse_but_united_online_appendix.pdf?rlkey=qdqro6qrgq9x2zxrypm439cc0&st=xblpwe3s&dl=0">Online Appendix</a>
+    <a target="_blank" rel="noopener" href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/UTGORW">Replication Files</a>
   </div>
   <details class="abstract">
     <summary>Abstract</summary>
@@ -47,10 +47,10 @@ author_profile: true
 
 <div class="paper">
   <div class="paper-title">A Nowcasting Model for Ecuador: Implementing a Time-Varying Mean Output Growth</div>
-  with <a href="https://sites.google.com/site/manuelgonzalezastudillo/home">Manuel González-Astudillo</a>. <em>Economic Modelling</em> (2019)
+  with <a target="_blank" rel="noopener" href="https://sites.google.com/site/manuelgonzalezastudillo/home">Manuel González-Astudillo</a>. <em>Economic Modelling</em> (2019)
   <div class="paper-links">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0264999318311775">Published Version</a>
-    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3210113">Working Paper</a>
+    <a target="_blank" rel="noopener" href="https://www.sciencedirect.com/science/article/pii/S0264999318311775">Published Version</a>
+    <a target="_blank" rel="noopener" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3210113">Working Paper</a>
   </div>
   <details class="abstract">
     <summary>Abstract</summary>
@@ -64,7 +64,7 @@ author_profile: true
   <div class="paper-title">When the State Can't Deliver: Land Reform and Long-Term Poverty in Ecuador</div>
   Forthcoming, <em>The Roots of Underdevelopment, Vol. 2</em>
   <div class="paper-links">
-    <a href="https://www.dropbox.com/scl/fi/rdrlgypr3mfbw8xmwbd95/land_reforms_ecuador_chapter_August2025.pdf?rlkey=stqyh4lu5ct1c775jdo7lccys&st=n26eurkj&dl=0">Working Paper</a>
+    <a target="_blank" rel="noopener" href="https://www.dropbox.com/scl/fi/rdrlgypr3mfbw8xmwbd95/land_reforms_ecuador_chapter_August2025.pdf?rlkey=stqyh4lu5ct1c775jdo7lccys&st=n26eurkj&dl=0">Working Paper</a>
   </div>
   <details class="abstract">
     <summary>Abstract</summary>
@@ -74,9 +74,9 @@ author_profile: true
 
 <div class="paper">
   <div class="paper-title">Victory, Institutions, and State Formation in Latin America</div>
-  with <a href="https://sites.google.com/site/nicholasgachet/home">Nicholas Gachet</a>. R&amp;R, <em>Journal of Latin American Studies</em>
+  with <a target="_blank" rel="noopener" href="https://sites.google.com/site/nicholasgachet/home">Nicholas Gachet</a>. R&amp;R, <em>Journal of Latin American Studies</em>
   <div class="paper-links">
-    <a href="https://www.dropbox.com/scl/fi/m3pijracmmjbew5vc4jet/Victory__Institutions__and_the_Making_of_States_august2026.pdf?rlkey=tq2j6a0ig4fqrljtw39akhwrs&st=hfu28emv&dl=0">Working Paper</a>
+    <a target="_blank" rel="noopener" href="https://www.dropbox.com/scl/fi/m3pijracmmjbew5vc4jet/Victory__Institutions__and_the_Making_of_States_august2026.pdf?rlkey=tq2j6a0ig4fqrljtw39akhwrs&st=hfu28emv&dl=0">Working Paper</a>
   </div>
   <details class="abstract">
     <summary>Abstract</summary>
@@ -86,9 +86,9 @@ author_profile: true
 
 <div class="paper">
   <div class="paper-title">Joining the Revolution: Elite Support for Redistributive Movements</div>
-  with <a href="https://ivansanmiguel.github.io/research/">Ivan San Miguel</a>
+  with <a target="_blank" rel="noopener" href="https://ivansanmiguel.github.io/research/">Ivan San Miguel</a>
   <div class="paper-links">
-    <a href="https://www.dropbox.com/scl/fi/h1u4rj055eyk5lhmtlvec/joining_the_revolution_sept2026.pdf?rlkey=v1egd4vpbktn9vr8ae4dyxrov&st=8wpyxlf7&dl=0">Working Paper</a>
+    <a target="_blank" rel="noopener" href="https://www.dropbox.com/scl/fi/h1u4rj055eyk5lhmtlvec/joining_the_revolution_sept2026.pdf?rlkey=v1egd4vpbktn9vr8ae4dyxrov&st=8wpyxlf7&dl=0">Working Paper</a>
   </div>
   <details class="abstract">
     <summary>Abstract</summary>
@@ -100,17 +100,17 @@ author_profile: true
 
 <div class="paper">
   <div class="paper-title">Educational Expansion and Religious School Infrastructure</div>
-  with <a href="https://sites.google.com/site/nicholasgachet/home">Nicholas Gachet</a>
+  with <a target="_blank" rel="noopener" href="https://sites.google.com/site/nicholasgachet/home">Nicholas Gachet</a>
 </div>
 
 <div class="paper">
   <div class="paper-title">Land Reform and the Rise of Cooperatives</div>
-  with <a href="https://sites.google.com/site/nicholasgachet/home">Nicholas Gachet</a> and <a href="https://jendara.com/">Joaquin Endara</a>
+  with <a target="_blank" rel="noopener" href="https://sites.google.com/site/nicholasgachet/home">Nicholas Gachet</a> and <a target="_blank" rel="noopener" href="https://jendara.com/">Joaquin Endara</a>
 </div>
 
 <div class="paper">
   <div class="paper-title">Commodity Booms and the Politics of Abolition: Evidence from Republican Peru</div>
-  with <a href="http://www.kimberlyrenk.com">Kimberly Renk</a> and <a href="https://ivansanmiguel.github.io/research/">Ivan San Miguel</a>
+  with <a target="_blank" rel="noopener" href="http://www.kimberlyrenk.com">Kimberly Renk</a> and <a target="_blank" rel="noopener" href="https://ivansanmiguel.github.io/research/">Ivan San Miguel</a>
 </div>
 
 ## Book Chapters
@@ -119,7 +119,7 @@ author_profile: true
   <div class="paper-title">Responsabilidad fiscal en economía dolarizada</div>
   with Felipe Hurtado, José Mieles, and Diego Guerra. In <em>Política Monetaria y Fiscal: ¿Ha aprendido América Latina a mitigar los efectos de las crisis?</em> SOPLA (2015), pp. 151–174.
   <div class="paper-links">
-    <a href="https://www.kas.de/c/document_library/get_file?groupId=252038&uuid=22b68ade-3969-4b71-243b-216ab094bbf9">Published Version</a>
+    <a target="_blank" rel="noopener" href="https://www.kas.de/c/document_library/get_file?groupId=252038&uuid=22b68ade-3969-4b71-243b-216ab094bbf9">Published Version</a>
   </div>
 </div>
 
@@ -127,7 +127,7 @@ author_profile: true
   <div class="paper-title">Los desafíos de la educación preescolar, básica y media en Ecuador</div>
   with Sebastián Oleas and José Mieles. In <em>Los Desafíos de Educación Preescolar, Básica y Media en América Latina</em>. SOPLA (2014), pp. 177–194.
   <div class="paper-links">
-    <a href="https://www.kas.de/c/document_library/get_file?groupId=252038&uuid=20f5612f-3277-1a09-23f0-7d217fefc09c">Published Version</a>
+    <a target="_blank" rel="noopener" href="https://www.kas.de/c/document_library/get_file?groupId=252038&uuid=20f5612f-3277-1a09-23f0-7d217fefc09c">Published Version</a>
   </div>
 </div>
 
@@ -135,10 +135,10 @@ author_profile: true
 
 <div class="paper">
   <div class="paper-title">Review Essay: The Original Sin of Latin American States: Formation, Building and Capacity</div>
-  with <a href="https://sites.google.com/view/raulaldazpena/">Raul Aldaz-Pena</a>. <em>Journal of Historical Political Economy</em> (2025)
+  with <a target="_blank" rel="noopener" href="https://sites.google.com/view/raulaldazpena/">Raul Aldaz-Pena</a>. <em>Journal of Historical Political Economy</em> (2025)
   <div class="paper-links">
-    <a href="https://nowpublishers.com/article/Details/HPE-0085">Published Version</a>
-    <a href="https://www.researchgate.net/publication/382394287_The_Original_Sin_of_Latin_American_States_Formation_and_Capacity">Working Paper</a>
+    <a target="_blank" rel="noopener" href="https://nowpublishers.com/article/Details/HPE-0085">Published Version</a>
+    <a target="_blank" rel="noopener" href="https://www.researchgate.net/publication/382394287_The_Original_Sin_of_Latin_American_States_Formation_and_Capacity">Working Paper</a>
   </div>
   <details class="abstract">
     <summary>Abstract</summary>
